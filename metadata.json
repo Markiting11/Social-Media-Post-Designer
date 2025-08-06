@@ -1,0 +1,6 @@
+{
+  "name": "Social Post Pro",
+  "description": "An AI-powered web application that generates well-formatted social media posts with accompanying images based on a user-provided topic and selected platform.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
